@@ -9,7 +9,7 @@ EL_REPO ?= https://github.com/the-third-mountain/yhwh-el.git
 EL_REF ?= master
 APK_PUBLISHER_REPO ?= https://github.com/the-third-mountain/yhwh.git
 APK_PUBLISHER_SOURCE ?= $(if $(wildcard ../yhwh/bin/publish-yhwh-apk),$(abspath ../yhwh),$(CURDIR)/src/yhwh)
-APK_TOOLS_REPO ?= https://github.com/the-third-mountain/the-third-mountain.git
+APK_TOOLS_REPO ?= https://github.com/thedynamiclinker/the-third-mountain.git
 export YHWH_EL_SOURCE := $(abspath $(EL_SOURCE))
 
 APK_DIR := var/tmp/yhwh/mobile
