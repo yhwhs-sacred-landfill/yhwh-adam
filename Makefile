@@ -75,3 +75,7 @@ install: android-apk
 
 uninstall:
 	rm -f "$(DESTDIR)$(PREFIX)/bin/yhwh-adam" "$(DESTDIR)$(PREFIX)/share/yhwh-adam/yhwh-adam-debug.apk"
+
+
+.PHONY: db
+db: ; @cat -- README.md
